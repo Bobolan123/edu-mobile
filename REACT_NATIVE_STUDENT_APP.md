@@ -53,7 +53,7 @@ A mobile learning application for students built with **Expo React Native** and 
 │  - Continue learning    │
 └───────────┬─────────────┘
             │
-            ├──────────────┬─────────────┐
+            ├──────────────┬
             │              │
             ▼              ▼
 ┌────────────────┐  ┌──────────┐

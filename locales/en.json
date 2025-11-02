@@ -1,0 +1,89 @@
+{
+  "onboarding": {
+    "title": "Mindful Maze",
+    "subtitle": "Your Learning Companion",
+    "slide1Title": "Learn Anywhere, Anytime",
+    "slide1Desc": "Study your enrolled courses on the go",
+    "slide2Title": "Track Your Progress",
+    "slide2Desc": "Monitor your learning journey",
+    "slide3Title": "Learn at Your Pace",
+    "slide3Desc": "Watch lectures at your convenience",
+    "getStarted": "Get Started",
+    "skip": "Skip"
+  },
+  "auth": {
+    "welcomeBack": "Welcome Back",
+    "email": "Email",
+    "password": "Password",
+    "rememberMe": "Remember Me",
+    "login": "Login",
+    "forgotPassword": "Forgot Password?",
+    "continueWithGoogle": "Continue with Google",
+    "noAccount": "Don't have an account? Contact admin",
+    "invalidCredentials": "Invalid email or password",
+    "loginSuccess": "Login successful"
+  },
+  "myLearning": {
+    "title": "My Learning",
+    "search": "Search courses...",
+    "all": "All",
+    "inProgress": "In Progress",
+    "completed": "Completed",
+    "continue": "Continue Learning",
+    "noCourses": "No enrolled courses yet",
+    "progress": "Progress",
+    "lastActivity": "Last activity",
+    "refreshing": "Refreshing..."
+  },
+  "coursePlayer": {
+    "lectures": "Lectures",
+    "markComplete": "Mark as Complete",
+    "marked": "Marked as Complete",
+    "completed": "Completed",
+    "locked": "Locked",
+    "duration": "Duration"
+  },
+  "profile": {
+    "title": "Profile",
+    "editProfile": "Edit Profile",
+    "changePassword": "Change Password",
+    "language": "Language",
+    "about": "About",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "logout": "Logout",
+    "logoutConfirm": "Are you sure you want to logout?",
+    "cancel": "Cancel",
+    "confirm": "Confirm"
+  },
+  "editProfile": {
+    "title": "Edit Profile",
+    "name": "Name",
+    "bio": "Bio",
+    "save": "Save Changes",
+    "uploading": "Uploading...",
+    "updateSuccess": "Profile updated successfully",
+    "updateError": "Failed to update profile"
+  },
+  "changePassword": {
+    "title": "Change Password",
+    "currentPassword": "Current Password",
+    "newPassword": "New Password",
+    "confirmPassword": "Confirm New Password",
+    "save": "Change Password",
+    "passwordMismatch": "Passwords do not match",
+    "passwordTooShort": "Password must be at least 8 characters",
+    "changeSuccess": "Password changed successfully",
+    "changeError": "Failed to change password"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "done": "Done"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "onboarding": {
+    "title": "Mindful Maze",
+    "subtitle": "Người đồng hành học tập",
+    "slide1Title": "Học mọi lúc mọi nơi",
+    "slide1Desc": "Học các khóa đã đăng ký trên di động",
+    "slide2Title": "Theo dõi tiến độ",
+    "slide2Desc": "Giám sát hành trình học tập của bạn",
+    "slide3Title": "Học theo tốc độ của bạn",
+    "slide3Desc": "Xem bài giảng theo sự thuận tiện của bạn",
+    "getStarted": "Bắt đầu",
+    "skip": "Bỏ qua"
+  },
+  "auth": {
+    "welcomeBack": "Chào mừng trở lại",
+    "email": "Email",
+    "password": "Mật khẩu",
+    "rememberMe": "Ghi nhớ đăng nhập",
+    "login": "Đăng nhập",
+    "forgotPassword": "Quên mật khẩu?",
+    "continueWithGoogle": "Tiếp tục với Google",
+    "noAccount": "Chưa có tài khoản? Liên hệ quản trị viên",
+    "invalidCredentials": "Email hoặc mật khẩu không hợp lệ",
+    "loginSuccess": "Đăng nhập thành công"
+  },
+  "myLearning": {
+    "title": "Khóa học của tôi",
+    "search": "Tìm khóa học...",
+    "all": "Tất cả",
+    "inProgress": "Đang học",
+    "completed": "Đã hoàn thành",
+    "continue": "Tiếp tục học",
+    "noCourses": "Chưa có khóa học nào",
+    "progress": "Tiến độ",
+    "lastActivity": "Hoạt động gần nhất",
+    "refreshing": "Đang tải lại..."
+  },
+  "coursePlayer": {
+    "lectures": "Bài giảng",
+    "markComplete": "Đánh dấu hoàn thành",
+    "marked": "Đã đánh dấu hoàn thành",
+    "completed": "Đã hoàn thành",
+    "locked": "Đã khóa",
+    "duration": "Thời lượng"
+  },
+  "profile": {
+    "title": "Hồ sơ",
+    "editProfile": "Chỉnh sửa hồ sơ",
+    "changePassword": "Đổi mật khẩu",
+    "language": "Ngôn ngữ",
+    "about": "Về ứng dụng",
+    "privacy": "Chính sách bảo mật",
+    "terms": "Điều khoản sử dụng",
+    "logout": "Đăng xuất",
+    "logoutConfirm": "Bạn có chắc chắn muốn đăng xuất?",
+    "cancel": "Hủy",
+    "confirm": "Xác nhận"
+  },
+  "editProfile": {
+    "title": "Chỉnh sửa hồ sơ",
+    "name": "Tên",
+    "bio": "Tiểu sử",
+    "save": "Lưu thay đổi",
+    "uploading": "Đang tải lên...",
+    "updateSuccess": "Cập nhật hồ sơ thành công",
+    "updateError": "Không thể cập nhật hồ sơ"
+  },
+  "changePassword": {
+    "title": "Đổi mật khẩu",
+    "currentPassword": "Mật khẩu hiện tại",
+    "newPassword": "Mật khẩu mới",
+    "confirmPassword": "Xác nhận mật khẩu mới",
+    "save": "Đổi mật khẩu",
+    "passwordMismatch": "Mật khẩu không khớp",
+    "passwordTooShort": "Mật khẩu phải có ít nhất 8 ký tự",
+    "changeSuccess": "Đổi mật khẩu thành công",
+    "changeError": "Không thể đổi mật khẩu"
+  },
+  "common": {
+    "loading": "Đang tải...",
+    "error": "Đã xảy ra lỗi",
+    "retry": "Thử lại",
+    "save": "Lưu",
+    "cancel": "Hủy",
+    "delete": "Xóa",
+    "edit": "Sửa",
+    "done": "Xong"
+  }
+}
